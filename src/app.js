@@ -5,7 +5,7 @@ const express = require('express');
 function createApp({ itemsUrl }) {
   const app = express();
   const tags = [];
-  let nextId = 1;
+  let nextTagId = 1;
 
   app.use(express.json());
 
