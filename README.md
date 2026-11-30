@@ -1,6 +1,6 @@
 # e2e-delivery-blocked
 
-A small Node.js (Express) tag service used as a target for end-to-end testing, next to e2e-pr-app. Owner: agent d.
+A small Node.js (Express) tag service used as a target for end-to-end testing, next to e2e-pr-app. Owner: agent d (runs on pull requests).
 
 Used by UC-13.2: the test adds a ruleset that blocks Testbot's `skyramp-testbot/*` branches here, checks that delivery fails for this repository while e2e-pr-app still gets its tests, then removes the ruleset. The repository itself has no ruleset or branch protection.
 
