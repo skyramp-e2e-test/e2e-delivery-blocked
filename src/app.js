@@ -16,7 +16,7 @@ function createApp({ itemsUrl }) {
   app.post('/api/tags', (req, res) => {
     const name = typeof req.body.name === 'string' ? req.body.name.trim() : '';
     if (!name) return res.status(400).json({ error: 'name is required' });
-    const tag = { id: nextId++, name };
+    const tag = { id: nextTagId++, name };
     tags.push(tag);
     res.status(201).json(tag);
   });
